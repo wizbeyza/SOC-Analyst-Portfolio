@@ -1,2 +1,37 @@
-# SOC-Analyst-Portfolio
-My cybersecurity learning journey, hands-on TryHackMe labs, SOC investigations, network security, SIEM, log analysis and incident response.
+# SOC Analyst Portfolio
+
+## About Me
+
+I am an aspiring SOC Analyst currently developing my skills in cybersecurity, network security, threat detection, and incident response.
+
+My goal is to gain practical experience and secure a SOC Analyst internship.
+
+## Currently Learning
+
+- Networking Fundamentals
+- OSI and TCP/IP Models
+- Cybersecurity Fundamentals
+- SIEM and Log Analysis
+- Phishing Analysis
+- Incident Response
+
+## TryHackMe
+
+This section documents my cybersecurity training, completed rooms, practical exercises, and learning progress.
+
+- Profile: [My TryHackMe Profile](https://tryhackme.com/p/beyzagrcml)
+
+## Practical Projects
+
+Practical investigations and analysis reports will be added as I progress through my training.
+
+## Certifications
+
+### Cisco Networking Academy – CCNA: Introduction to Networks
+
+- Issuer: Cisco Networking Academy
+- Status: Completed
+- Skills: Networking Fundamentals, OSI Model,
+  TCP/IP, IPv4, IPv6, Switching and Routing Fundamentals.
+
+This portfolio is continuously updated as I develop my cybersecurity skills.
