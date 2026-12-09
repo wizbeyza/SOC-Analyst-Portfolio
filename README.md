@@ -27,11 +27,12 @@ Practical investigations and analysis reports will be added as I progress throug
 
 ## Certifications
 
-### Cisco Networking Academy – CCNA: Introduction to Networks
+### Cisco Networking Academy – CCNA: Introduction to Networks 
 
 - Issuer: Cisco Networking Academy
 - Status: Completed
 - Skills: Networking Fundamentals, OSI Model,
   TCP/IP, IPv4, IPv6, Switching and Routing Fundamentals.
+  [View Certificate](Certificates/CCNA-_Introduction_to_Networks_certificate.pdf)
 
 This portfolio is continuously updated as I develop my cybersecurity skills.
