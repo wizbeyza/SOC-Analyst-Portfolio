@@ -31,6 +31,7 @@ Practical investigations and analysis reports will be added as I progress throug
 
 - Issuer: Cisco Networking Academy
 - Status: Completed
+- Date: September 29, 2026
 - Skills: Networking Fundamentals, OSI Model,
   TCP/IP, IPv4, IPv6, Switching and Routing Fundamentals.
   [View Certificate](Certificates/CCNA-_Introduction_to_Networks_certificate.pdf)
