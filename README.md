@@ -35,4 +35,13 @@ Practical investigations and analysis reports will be added as I progress throug
   TCP/IP, IPv4, IPv6, Switching and Routing Fundamentals.
   [View Certificate](Certificates/CCNA-_Introduction_to_Networks_certificate.pdf)
 
+### Turkcell Academy – Network Fundamentals
+
+- Issuer: Turkcell Academy – Geleceği Yazanlar
+- Status: Successfully Completed
+- Date: December 4, 2026
+- Focus Area: Network Fundamentals
+
+  [View Certificate](Certificates/Beyzanur%20G%C3%BCrcemal%20-%20Temel%20Network%20E%C4%9Fitimi.pdf)
+
 This portfolio is continuously updated as I develop my cybersecurity skills.
